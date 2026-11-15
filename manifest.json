@@ -4,10 +4,17 @@
   "version": "1.0",
   "description": "My first Firefox extension!",
   "icons": {
-  "48": "icon.png",
-  "96": "icon.png"
-},
-"browser_action": {
-  "default_popup": "popup.html",
-  "default_icon": "icon.png"
+    "48": "icons/icon.svg",
+    "96": "icons/icon.svg"
+  },
+  "browser_action": {
+    "default_popup": "popup.html",
+    "default_icon": "icons/icon.svg",
+    "default_title": "KairoKode"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "firefox-extension@kairokode.github.io"
+    }
+  }
 }

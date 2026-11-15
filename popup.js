@@ -1,3 +1,3 @@
 document.getElementById("myButton").addEventListener("click", () => {
-  alert("Firefox extension is working! 🔥");
+  document.getElementById("message").textContent = "Firefox extension is working! 🔥";
 });
