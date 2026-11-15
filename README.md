@@ -7,12 +7,14 @@ My first Firefox extension built with vanilla JavaScript and HTML.
 - A button that updates a message inside the popup when clicked, instead of showing a native alert, so the text always fits the popup window.
 
 ## Project Structure
+```
 kairokode-extension/
-├── manifest.json     # Extension metadata (Manifest V2)
-├── popup.html        # Popup layout and styling
-├── popup.js          # Button click behavior
+├── manifest.json   # Extension metadata (Manifest V2)
+├── popup.html      # Popup layout and styling
+├── popup.js        # Button click behavior
 └── icons/
-    └── icon.png      # 48x48 and 96x96 toolbar icon
+    └── icon.svg    # Toolbar icon (scalable)
+```
 
 ## Installation
 1. Open Firefox and go to `about:debugging`
@@ -21,7 +23,6 @@ kairokode-extension/
 
 Temporary add-ons are removed when Firefox restarts, so you'll need to load them again after closing the browser.
 
-
 ## Technologies Used
 - HTML
 - CSS (inlined)
@@ -29,6 +30,7 @@ Temporary add-ons are removed when Firefox restarts, so you'll need to load them
 
 ---
 
-## Version
+Built with ❤️ by [kairokode](https://github.com/kairokode)
 
+## Version
 1.0
